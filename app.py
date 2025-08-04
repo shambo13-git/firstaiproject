@@ -4,7 +4,7 @@ import docx
 import openai
 import os
 
-# Set your OpenAI API key here or as environment variable OPENAI_API_KEY
+# Set your OpenAI API key here or as environment variable key openai.api_key
 openai.api_key = os.getenv("OPENAI_API_KEY") or " "
 
 def extract_text_from_pdf(file):
